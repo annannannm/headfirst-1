@@ -379,3 +379,120 @@ margin-bottom: 60px;
     padding-top: 20px;
     border-bottom: 2px solid darkgray;
 }
+
+.survey {
+    padding: 50px 20px 70px;
+    background-color: white;
+}
+
+.survey h1 {
+    width: 100%;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.survey h1:after {
+    display: block;
+    height: 2px;
+    background-color: orange;
+    content: " ";
+    width: 100px;
+    margin: 30px auto 20px;
+}
+
+.survey-form {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.survey-form .flexbox-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.survey-form .flexbox-item {
+    width: 60%;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.survey-form label {
+    font-weight: 400;
+}
+
+.survey-form input,
+.survey-form select,
+.survey-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-family: 'Lato', sans-serif;
+    font-size: 90%;
+}
+
+.survey-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.survey-form .newsletter label {
+    grid-column: 2;
+    width: fit-content;
+}
+
+.survey-form .newsletter input {
+    width: auto;
+    margin-right: 8px;
+}
+
+.survey-submit {
+    grid-column: 2;
+    border: 1px solid orange;
+    cursor: pointer;
+    font-family: 'Lato', sans-serif;
+    font-size: 100%;
+}
+
+.footer {
+    background-color: #333;
+    padding: 50px 20px;
+    color: #888;
+    text-align: center;
+}
+
+.footer .flexbox-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.footer li a {
+    color: #888;
+    text-transform: none;
+}
+
+.footer li a:hover {
+    color: white;
+    border-bottom: none;
+}
+
+.footer h4 {
+    margin-top: 30px;
+    color: #888;
+    font-weight: 300;
+}
